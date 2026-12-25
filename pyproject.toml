@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thermal-shepherd"
+version = "0.1.0"
+description = "AI-driven thermal governance: predictive duty-cycle control, safety brakes, and power leveling using stdlib only."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+keywords = ["thermal", "power", "governor", "AI", "safety", "sustainability"]
+authors = [{ name = "thermal-shepherd contributors" }]
+
+[project.scripts]
+thermal-shepherd = "thermal_shepherd.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
