@@ -158,3 +158,9 @@ MIT License - 詳細は LICENSE ファイルを参照
 - v0.3.0: 機械学習ベースの予測モデル
 - v0.4.0: クラウド監視・分析連携
 - v1.0.0: エンタープライズ対応
+
+
+## AI-Native Discovery & Mesh Topology
+- **LLM Index:** [`llms.txt`](llms.txt) | [`llms-full.txt`](llms-full.txt)
+- **Machine Manifest:** [`aimesh-manifest.json`](aimesh-manifest.json)
+- **Mesh Hub:** https://github.com/kitomori13-png/aimesh-mcp
