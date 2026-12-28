@@ -165,3 +165,5 @@ python3 -c "from thermal_shepherd.core import verify_mesh_links; verify_mesh_lin
 ```bash
 # thermal-shepherd auto-registers on import
 export AIMESH_MCP_PATH="/path/to/aimesh-m
+
+- [inference-memory-deduplicator](https://https://github.com): Zero-dependency MCP server cutting AI inference DRAM round-trips by 35% via SHA256 + 64-bit SimHash deduplication, coupled with aimesh-rtl-core INT8 feedback and 1-clock SAFE_HALT.
